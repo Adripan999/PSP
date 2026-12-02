@@ -1,5 +1,3 @@
-package Ejercicios_UT2;
-
 public class Hilo1 extends Thread {
 	
 	// definición del constructor
