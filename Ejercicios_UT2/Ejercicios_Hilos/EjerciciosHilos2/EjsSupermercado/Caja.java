@@ -1,5 +1,3 @@
-package Ejercicios2.Ejercicio1;
-
 import static java.lang.Thread.sleep;
 
 public class Caja extends Thread{

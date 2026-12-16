@@ -12,17 +12,15 @@ public class HiloParImpar implements Runnable{
 
         if(tipo == 1){
             for(int i = 2 ; i == 100; i +=2){
-                System.out.println("HILO " + nombre + " generando número par " + i);
-                try{
-                    Thread.sleep(100);
-                }catch(InterruptedException e){}
+                if (i % 2 ==0) {
+                    System.out.println("HILO " + nombre + " generando número par " + i);
+                }
             }
         }else if (tipo == 2) {
             for(int i = 101; i <= 200; i += 2){
-                System.out.println("HILO " + nombre + " generando número impar " + i);
-                try{
-                    Thread.sleep(100);
-                }catch(InterruptedException e){}
+                if (i % 2 != 0) {
+                    System.out.println("HILO " + nombre + " generando número impar " + i);
+                }
             }
         }
     }

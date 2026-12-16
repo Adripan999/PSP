@@ -1,5 +1,3 @@
-package Ejercicios2.Ejercicio1;
-
 import java.util.ArrayList;
 
 public class CajasEjecucion {

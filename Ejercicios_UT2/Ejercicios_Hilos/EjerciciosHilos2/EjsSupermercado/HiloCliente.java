@@ -1,5 +1,3 @@
-package Ejercicios2.Ejercicio1;
-
 public class HiloCliente extends Thread {
     private int numCli;
     private Cola cola;

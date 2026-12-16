@@ -1,6 +1,3 @@
-package Ejercicios2.Ejercicio1;
-
-
 public class Cola {
     private int numCaja;
     private int numCliente;
